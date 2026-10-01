@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Veterans Affairs - Home</title>
+    <script type="module" src="https://unpkg.com/@department-of-veterans-affairs/component-library@latest/dist/index.js"></script>
     <style>
         * {
             margin: 0;
@@ -12,19 +13,36 @@
         }
 
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
             line-height: 1.6;
-            color: #333;
+            color: #1b1b1b;
+            background-color: #ffffff;
+        }
+
+        /* VA Design System Colors */
+        :root {
+            --va-primary-darkest: #162e51;
+            --va-primary-dark: #1a4480;
+            --va-primary: #005ea2;
+            --va-primary-light: #73b3e7;
+            --va-primary-lightest: #d9e8f6;
+            --va-secondary: #d83933;
+            --va-neutral-dark: #565c65;
+            --va-neutral-light: #a9aeb1;
+            --va-neutral-lightest: #dfe1e2;
+            --va-bg-light: #f0f0f0;
+            --va-text-dark: #1b1b1b;
+            --va-text-subtle: #565c65;
         }
 
         header {
-            background: linear-gradient(135deg, #003f87 0%, #00539b 100%);
+            background-color: var(--va-primary-darkest);
             color: white;
-            padding: 1rem 0;
+            padding: 1.5rem 0;
             position: sticky;
             top: 0;
             z-index: 100;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
         }
 
         nav {
@@ -39,6 +57,7 @@
         .logo {
             font-size: 1.5rem;
             font-weight: bold;
+            letter-spacing: 0.05em;
         }
 
         nav ul {
@@ -50,7 +69,8 @@
         nav a {
             color: white;
             text-decoration: none;
-            transition: opacity 0.3s;
+            font-size: 0.95rem;
+            transition: opacity 0.2s;
         }
 
         nav a:hover {
@@ -58,37 +78,29 @@
         }
 
         .hero {
-            background: linear-gradient(135deg, #003f87 0%, #00539b 100%);
+            background-color: var(--va-primary-darkest);
             color: white;
             padding: 6rem 2rem;
             text-align: center;
         }
 
         .hero h1 {
-            font-size: 3rem;
-            margin-bottom: 1rem;
+            font-size: 2.75rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
         }
 
         .hero p {
             font-size: 1.25rem;
-            margin-bottom: 2rem;
+            margin-bottom: 2.5rem;
             opacity: 0.95;
+            font-weight: 400;
         }
 
-        .cta-button {
-            display: inline-block;
-            background: #ffc20e;
-            color: #003f87;
-            padding: 0.75rem 2rem;
-            border-radius: 5px;
-            text-decoration: none;
-            font-weight: bold;
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-        .cta-button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        .hero va-button {
+            --button-padding: 1rem 2.5rem;
+            --button-font-size: 1.05rem;
         }
 
         .container {
@@ -98,140 +110,162 @@
         }
 
         .services {
-            padding: 4rem 0;
-            background: #f8f9fa;
+            padding: 5rem 0;
+            background-color: var(--va-bg-light);
         }
 
         .services h2 {
             text-align: center;
-            font-size: 2.5rem;
+            font-size: 2.25rem;
+            font-weight: 700;
             margin-bottom: 3rem;
-            color: #003f87;
+            color: var(--va-primary-darkest);
         }
 
         .service-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
             gap: 2rem;
         }
 
         .service-card {
             background: white;
             padding: 2rem;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border: 1px solid var(--va-neutral-lightest);
             text-align: center;
-            transition: transform 0.3s, box-shadow 0.3s;
+            transition: box-shadow 0.3s, transform 0.3s;
         }
 
         .service-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transform: translateY(-2px);
         }
 
         .service-card h3 {
-            color: #003f87;
+            color: var(--va-primary-dark);
             margin-bottom: 1rem;
-            font-size: 1.5rem;
+            font-size: 1.4rem;
+            font-weight: 600;
         }
 
         .service-card p {
-            color: #666;
+            color: var(--va-text-subtle);
             font-size: 0.95rem;
+            line-height: 1.6;
         }
 
         .benefits {
-            padding: 4rem 0;
+            padding: 5rem 0;
+            background-color: white;
         }
 
         .benefits h2 {
             text-align: center;
-            font-size: 2.5rem;
+            font-size: 2.25rem;
+            font-weight: 700;
             margin-bottom: 3rem;
-            color: #003f87;
+            color: var(--va-primary-darkest);
         }
 
         .benefits-list {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2rem;
-        }
-
-        .benefit-item {
-            padding: 1.5rem;
-            border-left: 4px solid #ffc20e;
-            background: #f8f9fa;
-            border-radius: 4px;
-        }
-
-        .benefit-item h4 {
-            color: #003f87;
-            margin-bottom: 0.5rem;
-        }
-
-        .news {
-            padding: 4rem 0;
-            background: #f8f9fa;
-        }
-
-        .news h2 {
-            text-align: center;
-            font-size: 2.5rem;
-            margin-bottom: 3rem;
-            color: #003f87;
-        }
-
-        .news-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 2rem;
         }
 
+        .benefit-item {
+            padding: 1.75rem;
+            border-left: 5px solid var(--va-primary);
+            background: var(--va-primary-lightest);
+        }
+
+        .benefit-item h4 {
+            color: var(--va-primary-dark);
+            margin-bottom: 0.75rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .benefit-item p {
+            color: var(--va-text-subtle);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .news {
+            padding: 5rem 0;
+            background-color: var(--va-bg-light);
+        }
+
+        .news h2 {
+            text-align: center;
+            font-size: 2.25rem;
+            font-weight: 700;
+            margin-bottom: 3rem;
+            color: var(--va-primary-darkest);
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
         .news-card {
             background: white;
-            border-radius: 8px;
+            border: 1px solid var(--va-neutral-lightest);
             overflow: hidden;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: box-shadow 0.3s;
+        }
+
+        .news-card:hover {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
         }
 
         .news-card-header {
-            background: #003f87;
+            background: var(--va-primary-dark);
             color: white;
-            padding: 1rem;
-            font-weight: bold;
+            padding: 1.25rem;
+            font-weight: 600;
+            font-size: 1.05rem;
         }
 
         .news-card-body {
-            padding: 1.5rem;
+            padding: 1.75rem;
         }
 
         .news-card-body p {
-            color: #666;
+            color: var(--va-text-dark);
             margin-bottom: 1rem;
+            font-size: 0.95rem;
+            line-height: 1.6;
         }
 
         .news-date {
-            color: #999;
-            font-size: 0.9rem;
+            color: var(--va-neutral-light);
+            font-size: 0.85rem;
+            font-weight: 500;
         }
 
         footer {
-            background: #003f87;
+            background: var(--va-primary-darkest);
             color: white;
             padding: 3rem 0 1rem;
-            margin-top: 4rem;
+            margin-top: 0;
         }
 
         .footer-content {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
+            gap: 2.5rem;
             margin-bottom: 2rem;
         }
 
         .footer-section h4 {
             margin-bottom: 1rem;
-            color: #ffc20e;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: white;
         }
 
         .footer-section ul {
@@ -239,37 +273,46 @@
         }
 
         .footer-section ul li {
-            margin-bottom: 0.5rem;
+            margin-bottom: 0.75rem;
         }
 
         .footer-section a {
-            color: #ccc;
+            color: rgba(255, 255, 255, 0.8);
             text-decoration: none;
-            transition: color 0.3s;
+            font-size: 0.9rem;
+            transition: color 0.2s;
         }
 
         .footer-section a:hover {
-            color: #ffc20e;
+            color: white;
         }
 
         .footer-bottom {
             text-align: center;
             padding-top: 2rem;
-            border-top: 1px solid rgba(255,255,255,0.1);
-            color: #ccc;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.85rem;
         }
 
         @media (max-width: 768px) {
             nav ul {
                 gap: 1rem;
+                font-size: 0.85rem;
             }
 
             .hero h1 {
-                font-size: 2rem;
+                font-size: 1.9rem;
             }
 
             .hero p {
                 font-size: 1rem;
+            }
+
+            .services h2,
+            .benefits h2,
+            .news h2 {
+                font-size: 1.75rem;
             }
         }
     </style>
@@ -279,8 +322,8 @@
         <nav class="container" style="padding: 0;">
             <div class="logo">VA</div>
             <ul>
-                <li><a href="#benefits">Benefits</a></li>
                 <li><a href="#services">Services</a></li>
+                <li><a href="#benefits">Benefits</a></li>
                 <li><a href="#news">News</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
@@ -290,7 +333,7 @@
     <section class="hero">
         <h1>Welcome to Veterans Affairs</h1>
         <p>Serving those who served our country</p>
-        <a href="#" class="cta-button">Get Started</a>
+        <va-button text="Get Started" variation="primary"></va-button>
     </section>
 
     <section class="services" id="services">
