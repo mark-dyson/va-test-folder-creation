@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterans Affairs - Home</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #003f87 0%, #00539b 100%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #003f87 0%, #00539b 100%);
+            color: white;
+            padding: 6rem 2rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #ffc20e;
+            color: #003f87;
+            padding: 0.75rem 2rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .services {
+            padding: 4rem 0;
+            background: #f8f9fa;
+        }
+
+        .services h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #003f87;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+
+        .service-card h3 {
+            color: #003f87;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .service-card p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        .benefits {
+            padding: 4rem 0;
+        }
+
+        .benefits h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #003f87;
+        }
+
+        .benefits-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .benefit-item {
+            padding: 1.5rem;
+            border-left: 4px solid #ffc20e;
+            background: #f8f9fa;
+            border-radius: 4px;
+        }
+
+        .benefit-item h4 {
+            color: #003f87;
+            margin-bottom: 0.5rem;
+        }
+
+        .news {
+            padding: 4rem 0;
+            background: #f8f9fa;
+        }
+
+        .news h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #003f87;
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .news-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .news-card-header {
+            background: #003f87;
+            color: white;
+            padding: 1rem;
+            font-weight: bold;
+        }
+
+        .news-card-body {
+            padding: 1.5rem;
+        }
+
+        .news-card-body p {
+            color: #666;
+            margin-bottom: 1rem;
+        }
+
+        .news-date {
+            color: #999;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            background: #003f87;
+            color: white;
+            padding: 3rem 0 1rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 1rem;
+            color: #ffc20e;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: #ffc20e;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #ccc;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 1rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container" style="padding: 0;">
+            <div class="logo">VA</div>
+            <ul>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Welcome to Veterans Affairs</h1>
+        <p>Serving those who served our country</p>
+        <a href="#" class="cta-button">Get Started</a>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <h3>Healthcare</h3>
+                    <p>Comprehensive medical services and healthcare benefits for eligible veterans.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Education & Training</h3>
+                    <p>GI Bill benefits and educational assistance programs to advance your career.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Home & Loans</h3>
+                    <p>Mortgage guaranty and home loan programs designed for veterans.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Disability Benefits</h3>
+                    <p>Compensation for service-connected disabilities and related support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="benefits" id="benefits">
+        <div class="container">
+            <h2>Key Benefits</h2>
+            <div class="benefits-list">
+                <div class="benefit-item">
+                    <h4>Healthcare Coverage</h4>
+                    <p>Eligible veterans receive comprehensive medical care at VA facilities nationwide.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>Pension Support</h4>
+                    <p>Monthly financial assistance for qualified veterans and their dependents.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>Education Support</h4>
+                    <p>Post-9/11 GI Bill providing tuition assistance and stipends for education.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>Career Services</h4>
+                    <p>Vocational rehabilitation and employment assistance programs available.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>Family Support</h4>
+                    <p>Benefits extended to spouses and dependents of eligible veterans.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4>Mental Health Services</h4>
+                    <p>Specialized counseling and mental health support for veterans.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="news" id="news">
+        <div class="container">
+            <h2>Latest News & Updates</h2>
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-card-header">New Healthcare Initiative</div>
+                    <div class="news-card-body">
+                        <p>VA announces expanded telehealth services to improve access to care for veterans nationwide.</p>
+                        <p class="news-date">October 1, 2026</p>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-card-header">Education Benefits Update</div>
+                    <div class="news-card-body">
+                        <p>GI Bill rates increased for 2026-2027 academic year, benefiting thousands of veterans.</p>
+                        <p class="news-date">September 28, 2026</p>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-card-header">Employment Program Launch</div>
+                    <div class="news-card-body">
+                        <p>Veteran Job Training Program now available in 15 additional states.</p>
+                        <p class="news-date">September 25, 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Apply for Benefits</a></li>
+                        <li><a href="#">Find VA Services</a></li>
+                        <li><a href="#">Healthcare Portal</a></li>
+                        <li><a href="#">Education Programs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Veterans Crisis Line</a></li>
+                        <li><a href="#">Disability Rating</a></li>
+                        <li><a href="#">Appeals Process</a></li>
+                        <li><a href="#">File a Complaint</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 U.S. Department of Veterans Affairs. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
