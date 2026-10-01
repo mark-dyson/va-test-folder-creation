@@ -6,3 +6,6 @@ test
 
 
 test 2 update for commit
+
+update the color palette for VA Design System
+
