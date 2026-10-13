@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "skills": {
+    "pm-analytics": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/processes/analytics/SKILL.md",
+      "computedHash": "6db70ad471e3f7bf770fb3ec938a0d2bca9453d7bd15e3321ad5c47c3a53b9c5"
+    },
+    "pm-assumption-rigor-audit": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/audits/assumption-rigor/SKILL.md",
+      "computedHash": "936216601dc487b2d4a48b8f7d2f4a2d5c3c20b14ad1aa65b754373b4bb0eb38"
+    },
+    "pm-assumption-testing": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/processes/assumption-testing/SKILL.md",
+      "computedHash": "723eff7d95d178cf51bb6a6f4bad75bab4258dc6ad421264da26aa1f2bf0e8f5"
+    },
+    "pm-competitive-analysis": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/deliverables/competitive-analysis/SKILL.md",
+      "computedHash": "acbdd9776dcbc0f6eb360f5f2769809f01c630a65795294bf592fe2ef98a85fc"
+    },
+    "pm-decision-quality-audit": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/audits/decision-quality/SKILL.md",
+      "computedHash": "748c8feb5808954e2a99251fb0cff26890a6a9cee985beade17b7a343f85a656"
+    },
+    "pm-discovery": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/processes/discovery/SKILL.md",
+      "computedHash": "0fd8eaea6c494a03580d0acbc94d2ab2382aa5fd081eb43007fefd79ce456aa6"
+    },
+    "pm-experimentation-ab": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/processes/experimentation-ab/SKILL.md",
+      "computedHash": "c517c340e8730cbbc83659ce133f1b4382596744f9730941b53a6e809fb9bfbe"
+    },
+    "pm-gtm-plan": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/deliverables/gtm-plan/SKILL.md",
+      "computedHash": "d11878af0cc6fb9fb4cd6ae1d29c17e63595478ffa709d7094b34b5cf85d0fea"
+    },
+    "pm-idea-to-plan": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/workflows/idea-to-plan/SKILL.md",
+      "computedHash": "6669f20c976968bf0e4cdb7c8036bdedf107894e1af42de4bad3d65cc2c5fd11"
+    },
+    "pm-okr-metric-validity-audit": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/audits/okr-metric-validity/SKILL.md",
+      "computedHash": "c5d07bf9fb3a5f69fd600a435220fa4d30aaa5e459b20020b54aba9b30b49f07"
+    },
+    "pm-okrs-kpis": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/deliverables/okrs-kpis/SKILL.md",
+      "computedHash": "0ced1f4c3e3c974e48bde36af717a82fbbbd0646c7e95a7d80d0320c98552a6d"
+    },
+    "pm-personas-jtbd": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/foundations/personas-jtbd/SKILL.md",
+      "computedHash": "a3fba91464d1c5e1fda322e50b33c111b414a9d465019e63802e45b54357ab26"
+    },
+    "pm-prioritization": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/processes/prioritization/SKILL.md",
+      "computedHash": "65966941587b78acb96fb834c6e56e685ca6eacf11a3da5cf06e4b27e6c18903"
+    },
+    "pm-prioritization-rigor-audit": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/audits/prioritization-rigor/SKILL.md",
+      "computedHash": "24f187dc2d0ccc5b48815c3f3f467e1bf42e64722ebd5e3babb203c1770b01cf"
+    },
+    "pm-problem-statement": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/foundations/problem-statement/SKILL.md",
+      "computedHash": "6ca1df5c1a0fea46b785df81d803d90dc4f8ddd16008ca85912dab184d532ed7"
+    },
+    "pm-product-review": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/workflows/product-review/SKILL.md",
+      "computedHash": "28b220f342e82231139e1e092934a92e4786c96908ade0e5b29615b7c9a44ae2"
+    },
+    "pm-product-spec": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/deliverables/product-spec/SKILL.md",
+      "computedHash": "6fa7cd960a257cb861291a8c5e2b26f1f6ca7f418cae1a2b6765a31ce172e9d7"
+    },
+    "pm-roadmap": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/deliverables/roadmap/SKILL.md",
+      "computedHash": "7318d7851e97ead80fa9483b6a2553597e19817c834e8eb2e7305be07e271840"
+    },
+    "pm-spec-quality-audit": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/audits/spec-quality/SKILL.md",
+      "computedHash": "cef1335350ed4758387dfee0bb22e9dab20ffe6c617dc6d3871f14a545969334"
+    },
+    "pm-user-story": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/foundations/user-story/SKILL.md",
+      "computedHash": "888253fe2f39e9732f74ca39181cc10928d1330303bcb3bc59ac83b5fb71cca4"
+    },
+    "pm-vision-strategy": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "pm/deliverables/vision-strategy/SKILL.md",
+      "computedHash": "cde2e724bfa2df94a1e542f2be04c404b861e39b3e991423fc7a28dba366903a"
+    },
+    "ux-accessibility-audit": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/audits/accessibility/SKILL.md",
+      "computedHash": "fc4f52c4afdc8d509ba20cfab5e7b3b9e6647a40dcdb32ead9f129f52cae0d36"
+    },
+    "ux-activity-feed": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/screens/activity-feed/SKILL.md",
+      "computedHash": "a47ce7392c67d52ebc252fa41536918c5fc2ab6e4963b69cd1f000ada86a2954"
+    },
+    "ux-aesthetics-audit": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/audits/aesthetics/SKILL.md",
+      "computedHash": "38d3662197862a38b01c10b4897ca77cda2011e89e11ee0ef11616c793f47487"
+    },
+    "ux-buttons": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/components/buttons/SKILL.md",
+      "computedHash": "423942c1ce34df6ea04be15b6c56c3efba6d1ce4fbd6430dde92a4ba9ddb86b5"
+    },
+    "ux-cards": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/components/cards/SKILL.md",
+      "computedHash": "5eefac75aa442d23e92a59575bc9aee26417657eb886b3f5f52ed18b90f541fa"
+    },
+    "ux-checkout-payment": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/flows/checkout-payment/SKILL.md",
+      "computedHash": "5d29ac6bc5c9e2d29f34ed80b44938eab01ac572e356c69fc0b57cc14ac33ea8"
+    },
+    "ux-color": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/foundations/color/SKILL.md",
+      "computedHash": "da990e3753c7920c5f91649a91cbc63ca7872ff319ba20e208e092ac1cb28116"
+    },
+    "ux-contact-support": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/screens/contact-support/SKILL.md",
+      "computedHash": "06545a1fd2b1b6f155db532dd9ecef0c3025eda9670bf0fef1e61bc716324c34"
+    },
+    "ux-dark-patterns-audit": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/audits/dark-patterns/SKILL.md",
+      "computedHash": "081ac22e10889d37c49fb6627a50e1c62974ca2008589a0ab1dd2866d4dd227b"
+    },
+    "ux-dashboard": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/screens/dashboard/SKILL.md",
+      "computedHash": "a39e6565e24658714fe5796ac10b4e24923692a90f932cc18d9319237c317d02"
+    },
+    "ux-design-from-scratch": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/workflows/design-from-scratch/SKILL.md",
+      "computedHash": "e2a320e617f710f843db70fb21eff82d72680907bd19534fff441a75be820ba4"
+    },
+    "ux-design-review": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/workflows/design-review/SKILL.md",
+      "computedHash": "4e99cf6fd0b8b0870cddd79407b4fa5f508c691e29ba1e4d75d192f2050307a7"
+    },
+    "ux-empty-states": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/screens/empty-states/SKILL.md",
+      "computedHash": "3e41d5a8e3947d74ed213c01dd582582a973e61746868afc2d256aedcf319b35"
+    },
+    "ux-error-recovery": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/flows/error-recovery/SKILL.md",
+      "computedHash": "59a3e346b79c7cf228e15371301cedd9bda69dab63f17e8abcc2756c6bd6533d"
+    },
+    "ux-heuristics-audit": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/audits/heuristics/SKILL.md",
+      "computedHash": "e659825639ccbfacd5d3858cd5c5511477e19abcd1a140b02e97834997ad7c49"
+    },
+    "ux-iconography": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/foundations/iconography/SKILL.md",
+      "computedHash": "17d14f63e84b01a1282908650584a11e8c9591964c42d3937b57c4f4fe6acdec"
+    },
+    "ux-information-architecture-audit": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/audits/information-architecture/SKILL.md",
+      "computedHash": "1fd59c5ce8a524a28d7fa3f4658ebeb6cb72ce0868a0b1de5e3bf78ea172e64c"
+    },
+    "ux-inputs-and-forms": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/components/inputs-and-forms/SKILL.md",
+      "computedHash": "66d7f60a1a776ac22fbf50a7df96a2db83cff6d213a62236f0e7eda37ba82f72"
+    },
+    "ux-landing-page": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/screens/landing-page/SKILL.md",
+      "computedHash": "e30b10eebc2713c7ff6ddf3501ff25170a145e3f72cdb1bd2a8fb1dab0429618"
+    },
+    "ux-layout-spacing-grids": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/foundations/layout-spacing-grids/SKILL.md",
+      "computedHash": "1a51680ad70724aae77ee4272d40ecee1f1dee3080fecb98cfa90253af62be04"
+    },
+    "ux-loaders-and-progress": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/components/loaders-and-progress/SKILL.md",
+      "computedHash": "0880913945549c50c828ff43689a868a90c487d35819e53a5a03edd201b4f7b7"
+    },
+    "ux-login-signup": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/screens/login-signup/SKILL.md",
+      "computedHash": "14ae9b2ec53b8f732e6976457d02bbee04b4f944bf6fd28fecc76c7fd227612c"
+    },
+    "ux-menus": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/components/menus/SKILL.md",
+      "computedHash": "f8947ebc9844d540db607b833bc0a7103d5531977fcf591343f918ab22f4890a"
+    },
+    "ux-microcopy": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/foundations/microcopy/SKILL.md",
+      "computedHash": "0e3a3f97eed95b53a537ce05b4da2b44bcb625eacc867ee842cd4f9cb2213e78"
+    },
+    "ux-microcopy-audit": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/audits/microcopy/SKILL.md",
+      "computedHash": "ad531b0aed626d690e113ec5601cd15c87e73bb2627613edad728a560ae1f1d7"
+    },
+    "ux-mobile-responsiveness-audit": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/audits/mobile-responsiveness/SKILL.md",
+      "computedHash": "0dcf7d20458ffe880fb9732b9faf92408f8dd16460211768880b47d7d561efec"
+    },
+    "ux-modals-and-dialogs": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/components/modals-and-dialogs/SKILL.md",
+      "computedHash": "89966fdbe51b9190f81856bbbdd8f2213357905419d62227f6f17a68e108741d"
+    },
+    "ux-navigation": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/components/navigation/SKILL.md",
+      "computedHash": "57506b865158a7988f370897a6ac549f7be808e7d594a33dfbc172dbf7a79211"
+    },
+    "ux-notifications-and-toasts": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/components/notifications-and-toasts/SKILL.md",
+      "computedHash": "ccff158e3800c0213507a52b3b169f742df30557c4e3433c7533568b94f6e4f6"
+    },
+    "ux-offboarding": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/flows/offboarding/SKILL.md",
+      "computedHash": "8e2583eb5cb6263dc253b31716cf757ff74a5fca088edc0fb541633db7e61311"
+    },
+    "ux-onboarding": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/flows/onboarding/SKILL.md",
+      "computedHash": "668c22ec0a2a9dafed9d269e49664357bb57b4c312c8c23edea839f91a7d3984"
+    },
+    "ux-pricing": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/screens/pricing/SKILL.md",
+      "computedHash": "021e06dc6162c339223eca80d90b4b3771b9f21673af758102f4927b3958ba70"
+    },
+    "ux-search": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/components/search/SKILL.md",
+      "computedHash": "48c0409f39d8b7b108f646cef7755aaff513c581723733470c8f9c485755fc69"
+    },
+    "ux-selection-controls": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/components/selection-controls/SKILL.md",
+      "computedHash": "e722f66d8dbb625bad7b8b8de903c7496f38e8383aa81febcc4c3bdcaacc1804"
+    },
+    "ux-settings": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/screens/settings/SKILL.md",
+      "computedHash": "3d5bf8c3f5b8a47d45007bab30bf0c2a0334425362d43dda16224256699a99a2"
+    },
+    "ux-tables": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/components/tables/SKILL.md",
+      "computedHash": "b4bf5b94ee2b54908aeb9df6f1d01308ca9421cff1533f727ed46f0de5b16152"
+    },
+    "ux-tooltips": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/components/tooltips/SKILL.md",
+      "computedHash": "a06edff50cb9f9172e464d733743afb78873c63bbec63e1ba054c6708860304e"
+    },
+    "ux-typography": {
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github",
+      "skillPath": "ux/foundations/typography/SKILL.md",
+      "computedHash": "4c50d496fc5872342f25e74a746508819e9f228a7944bef0bf0231dd490aef80"
+    }
+  }
+}
