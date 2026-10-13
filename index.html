@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Veterans Affairs - Home</title>
-    <script type="module" src="https://unpkg.com/@department-of-veterans-affairs/component-library@latest/dist/index.js"></script>
+    <script type="module" src="https://unpkg.com/@department-of-veterans-affairs/component-library@56.18.0/dist/index.js"></script>
     <style>
         * {
             margin: 0;
@@ -33,6 +33,48 @@
             --va-bg-light: #f0f0f0;
             --va-text-dark: #1b1b1b;
             --va-text-subtle: #565c65;
+
+            /* Roles (60-30-10: neutral surfaces / blue primary / one accent) */
+            --color-surface: #ffffff;
+            --color-surface-alt: var(--va-bg-light);
+            --color-on-primary: #ffffff;
+            --color-accent: #e5a000;
+            --color-accent-text: #5c4000;
+
+            /* Functional colors, kept separate from brand */
+            --color-success: #216e1f;
+            --color-success-bg: #ecf3ec;
+            --color-warning: #936f38;
+            --color-warning-bg: #faf3d1;
+            --color-error: #b50909;
+            --color-error-bg: #f4e3db;
+            --color-info: #0b4778;
+            --color-info-bg: #e7f6f8;
+        }
+
+        .skip-link {
+            position: absolute;
+            left: -9999px;
+            top: 0;
+            background: white;
+            color: var(--va-primary-darkest);
+            padding: 0.75rem 1rem;
+            z-index: 200;
+        }
+
+        .skip-link:focus {
+            left: 0;
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--va-primary-dark);
+            outline-offset: 2px;
+        }
+
+        header a:focus-visible,
+        footer a:focus-visible,
+        .skip-link:focus-visible {
+            outline-color: var(--color-accent);
         }
 
         header {
@@ -138,7 +180,12 @@
 
         .service-card:hover {
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-            transform: translateY(-2px);
+        }
+
+        @media (prefers-reduced-motion: no-preference) {
+            .service-card:hover {
+                transform: translateY(-2px);
+            }
         }
 
         .service-card h3 {
@@ -179,7 +226,7 @@
             background: var(--va-primary-lightest);
         }
 
-        .benefit-item h4 {
+        .benefit-item h3 {
             color: var(--va-primary-dark);
             margin-bottom: 0.75rem;
             font-size: 1.1rem;
@@ -242,7 +289,7 @@
         }
 
         .news-date {
-            color: var(--va-neutral-light);
+            color: var(--va-text-subtle);
             font-size: 0.85rem;
             font-weight: 500;
         }
@@ -261,7 +308,7 @@
             margin-bottom: 2rem;
         }
 
-        .footer-section h4 {
+        .footer-section h2 {
             margin-bottom: 1rem;
             font-size: 0.95rem;
             font-weight: 600;
@@ -278,7 +325,7 @@
 
         .footer-section a {
             color: rgba(255, 255, 255, 0.8);
-            text-decoration: none;
+            text-decoration: underline;
             font-size: 0.9rem;
             transition: color 0.2s;
         }
@@ -318,8 +365,9 @@
     </style>
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
     <header>
-        <nav class="container" style="padding: 0;">
+        <nav class="container" style="padding: 0;" aria-label="Primary">
             <div class="logo">VA</div>
             <ul>
                 <li><a href="#services">Services</a></li>
@@ -330,10 +378,11 @@
         </nav>
     </header>
 
+    <main id="main">
     <section class="hero">
         <h1>Welcome to Veterans Affairs</h1>
         <p>Serving those who served our country</p>
-        <va-button text="Get Started" variation="primary"></va-button>
+        <va-button text="Get Started" variation="primary" href="https://www.va.gov/how-to-apply/"></va-button>
     </section>
 
     <section class="services" id="services">
@@ -365,27 +414,27 @@
             <h2>Key Benefits</h2>
             <div class="benefits-list">
                 <div class="benefit-item">
-                    <h4>Healthcare Coverage</h4>
+                    <h3>Healthcare Coverage</h3>
                     <p>Eligible veterans receive comprehensive medical care at VA facilities nationwide.</p>
                 </div>
                 <div class="benefit-item">
-                    <h4>Pension Support</h4>
+                    <h3>Pension Support</h3>
                     <p>Monthly financial assistance for qualified veterans and their dependents.</p>
                 </div>
                 <div class="benefit-item">
-                    <h4>Education Support</h4>
+                    <h3>Education Support</h3>
                     <p>Post-9/11 GI Bill providing tuition assistance and stipends for education.</p>
                 </div>
                 <div class="benefit-item">
-                    <h4>Career Services</h4>
+                    <h3>Career Services</h3>
                     <p>Vocational rehabilitation and employment assistance programs available.</p>
                 </div>
                 <div class="benefit-item">
-                    <h4>Family Support</h4>
+                    <h3>Family Support</h3>
                     <p>Benefits extended to spouses and dependents of eligible veterans.</p>
                 </div>
                 <div class="benefit-item">
-                    <h4>Mental Health Services</h4>
+                    <h3>Mental Health Services</h3>
                     <p>Specialized counseling and mental health support for veterans.</p>
                 </div>
             </div>
@@ -397,58 +446,59 @@
             <h2>Latest News & Updates</h2>
             <div class="news-grid">
                 <div class="news-card">
-                    <div class="news-card-header">New Healthcare Initiative</div>
+                    <h3 class="news-card-header">New Healthcare Initiative</h3>
                     <div class="news-card-body">
                         <p>VA announces expanded telehealth services to improve access to care for veterans nationwide.</p>
-                        <p class="news-date">October 1, 2026</p>
+                        <p class="news-date"><time datetime="2026-10-01">October 1, 2026</time></p>
                     </div>
                 </div>
                 <div class="news-card">
-                    <div class="news-card-header">Education Benefits Update</div>
+                    <h3 class="news-card-header">Education Benefits Update</h3>
                     <div class="news-card-body">
                         <p>GI Bill rates increased for 2026-2027 academic year, benefiting thousands of veterans.</p>
-                        <p class="news-date">September 28, 2026</p>
+                        <p class="news-date"><time datetime="2026-09-28">September 28, 2026</time></p>
                     </div>
                 </div>
                 <div class="news-card">
-                    <div class="news-card-header">Employment Program Launch</div>
+                    <h3 class="news-card-header">Employment Program Launch</h3>
                     <div class="news-card-body">
                         <p>Veteran Job Training Program now available in 15 additional states.</p>
-                        <p class="news-date">September 25, 2026</p>
+                        <p class="news-date"><time datetime="2026-09-25">September 25, 2026</time></p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
+    </main>
 
     <footer id="contact">
         <div class="container">
             <div class="footer-content">
                 <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="#">Apply for Benefits</a></li>
-                        <li><a href="#">Find VA Services</a></li>
-                        <li><a href="#">Healthcare Portal</a></li>
-                        <li><a href="#">Education Programs</a></li>
+                    <h2 id="footer-quick">Quick Links</h2>
+                    <ul aria-labelledby="footer-quick">
+                        <li><a href="https://www.va.gov/how-to-apply/">Apply for Benefits</a></li>
+                        <li><a href="https://www.va.gov/find-locations/">Find VA Services</a></li>
+                        <li><a href="https://www.va.gov/health-care/">Healthcare Portal</a></li>
+                        <li><a href="https://www.va.gov/education/">Education Programs</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>Resources</h4>
-                    <ul>
-                        <li><a href="#">FAQ</a></li>
-                        <li><a href="#">Contact Us</a></li>
-                        <li><a href="#">Accessibility</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
+                    <h2 id="footer-resources">Resources</h2>
+                    <ul aria-labelledby="footer-resources">
+                        <li><a href="https://www.va.gov/resources/">FAQ</a></li>
+                        <li><a href="https://www.va.gov/contact-us/">Contact Us</a></li>
+                        <li><a href="https://www.va.gov/accessibility/">Accessibility</a></li>
+                        <li><a href="https://www.va.gov/privacy-policy/">Privacy Policy</a></li>
                     </ul>
                 </div>
                 <div class="footer-section">
-                    <h4>Support</h4>
-                    <ul>
-                        <li><a href="#">Veterans Crisis Line</a></li>
-                        <li><a href="#">Disability Rating</a></li>
-                        <li><a href="#">Appeals Process</a></li>
-                        <li><a href="#">File a Complaint</a></li>
+                    <h2 id="footer-support">Support</h2>
+                    <ul aria-labelledby="footer-support">
+                        <li><a href="https://www.veteranscrisisline.net/">Veterans Crisis Line</a></li>
+                        <li><a href="https://www.va.gov/disability/about-disability-ratings/">Disability Rating</a></li>
+                        <li><a href="https://www.va.gov/decision-reviews/">Appeals Process</a></li>
+                        <li><a href="https://www.va.gov/contact-us/">File a Complaint</a></li>
                     </ul>
                 </div>
             </div>
